@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f6f7fb;
+}
+
+.container {
+    background: #fff;
+    padding: 2rem 7rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgbA(0, 0, 0, 0.1);
+}
+
+.container.start .userResult{
+    transform-origin: left;
+    animation: userShake 0.7s ease infinite;
+}
+
+@keyframes userShake {
+    50%{
+        transform: rotate(10deg);
+    }
+}
+
+.container.start .cpuResult{
+    transform-origin: right;
+    animation: cpuShake 0.7s ease infinite;
+}
+
+@keyframes cpuShake {
+    50%{    
+        transform: rotate(-10deg);
+    }
+}
+
+.result {
+    text-align: center;
+    font-size: 2rem;
+    margin: 24px 0 0 0;
+}
+
+.resultImages {
+    display: flex;
+    column-gap: 7rem;
+}
+
+.resultImages img {
+    width: 100px;
+}
+
+.userResult img {
+    transform: rotate(90deg);
+}
+
+.cpuResult img {
+    transform: rotate(-90deg) rotateY(180deg);
+}
+
+.opcoesImagens {
+    display: flex;
+    align-items: center;
+    margin: 2.5rem 0 0 0;
+    justify-content: space-between;
+}
+
+.container.start .opcoesImagens{
+    pointer-events: none;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.opcoes:hover {
+    opacity: 1;
+}
+
+.opcoes.active {
+    opacity: 1;
+}
+
+.opcoes img {
+    pointer-events: none;
+
+}
+
+.opcoes p {
+    font-size: 1.235rem;
+    font-weight: 700;
+    margin: 1rem 0 0 0;
+    pointer-events: none;
+}
+
+.opcoes img {
+    width: 50px;
+}
